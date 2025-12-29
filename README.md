@@ -115,24 +115,9 @@ This extension:
 - Stores data locally in your browser
 - Does not send any data to external servers
 - Does not track your browsing history outside these platforms
-
-## Troubleshooting
-
-**Timer not showing?**
-
-- Make sure you're on a valid problem page
-- Try refreshing the page
-- Check if the extension is enabled in `chrome://extensions/`
-
-**Icons not loading?**
-
-- Make sure PNG icon files exist in the `icons` folder
-- Use the `generate-icons.html` tool to create them
-
-## License
-
-MIT License - Feel free to modify and distribute!
+ tool to create them
 
 ---
 
 Happy coding! 🚀
+
