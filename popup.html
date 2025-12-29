@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CP Timer</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="popup-container">
+      <header class="popup-header">
+        <div class="logo">
+          <span class="logo-icon">⏱</span>
+          <span class="logo-text">CP Timer</span>
+        </div>
+      </header>
+
+      <div class="stats-summary">
+        <div class="stat-card">
+          <span class="stat-value" id="total-problems">0</span>
+          <span class="stat-label">Problems</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="total-time">0h</span>
+          <span class="stat-label">Total Time</span>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <button id="filter-all" class="filter-btn active">All</button>
+        <button id="filter-cf" class="filter-btn">Codeforces</button>
+        <button id="filter-lc" class="filter-btn">LeetCode</button>
+      </div>
+
+      <div class="section">
+        <div class="section-header">
+          <h3>Recent Problems</h3>
+          <button id="clear-history" class="btn-icon" title="Clear History">
+            🗑
+          </button>
+        </div>
+        <div id="history-list" class="history-list">
+          <div class="empty-state">
+            <span>📝</span>
+            <p>No problems tracked yet</p>
+            <small>Start solving to track your time</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
